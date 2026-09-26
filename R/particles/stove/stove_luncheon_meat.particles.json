@@ -51,7 +51,7 @@
         "description": {
             "basic_render_parameters": {
                 "material": "particles_alpha",
-                "texture": "textures/items/luncheon_meat"
+                "texture": "textures/items/luncheonmeatsdelight/luncheon_meat"
             },
             "identifier": "luncheonmeatsdelight:stove_luncheon_meat"
         }
