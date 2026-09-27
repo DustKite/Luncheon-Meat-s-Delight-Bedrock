@@ -32,7 +32,7 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/sliced_toast"
+                                            "texture": "textures/items/luncheonmeatsdelight/sliced_toast"
                                         }
                                     },
                                     {
@@ -46,7 +46,7 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/luncheon_meat"
+                                            "texture": "textures/items/luncheonmeatsdelight/luncheon_meat"
                                         }
                                     },
                                     {
@@ -60,7 +60,7 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/luncheon_meat"
+                                            "texture": "textures/items/luncheonmeatsdelight/luncheon_meat"
                                         }
                                     },
                                     {
@@ -86,7 +86,7 @@
                                                 7.5,
                                                 7.5
                                             ],
-                                            "texture": "textures/items/sliced_toast"
+                                            "texture": "textures/items/luncheonmeatsdelight/sliced_toast"
                                         }
                                     },
                                     {
@@ -100,7 +100,7 @@
                                                 7.5
                                             ],
                                             "type": "image",
-                                            "texture": "textures/items/luncheon_meat_sandwich"
+                                            "texture": "textures/items/luncheonmeatsdelight/luncheon_meat_sandwich"
                                         }
                                     }
                                 ]
@@ -123,8 +123,8 @@
                     "controls": [
                         {
                             "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
-                                "$cell0": "textures/items/luncheon_meat_can_raw",
-                                "$result": "textures/items/luncheon_meat_can"
+                                "$cell0": "textures/items/luncheonmeatsdelight/luncheon_meat_can_raw",
+                                "$result": "textures/items/luncheonmeatsdelight/luncheon_meat_can"
                             }
                         }
                     ]
@@ -165,8 +165,8 @@
                     "controls": [
                         {
                             "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
-                                "$cell0": "textures/items/can_shell_dough",
-                                "$result": "textures/items/can_shell_small_toast"
+                                "$cell0": "textures/items/luncheonmeatsdelight/can_shell_dough",
+                                "$result": "textures/items/luncheonmeatsdelight/can_shell_small_toast"
                             }
                         }
                     ]
@@ -186,12 +186,12 @@
                     "controls": [
                         {
                             "cooking_pot_recipe_cell@cooking_pot.cooking_pot_recipe_cell": {
-                                "$cell0": "textures/items/luncheon_meat",
-                                "$cell1": "textures/items/luncheon_meat",
+                                "$cell0": "textures/items/luncheonmeatsdelight/luncheon_meat",
+                                "$cell1": "textures/items/luncheonmeatsdelight/luncheon_meat",
                                 "$cell2": "textures/items/fried_egg",
                                 "$cell3": "textures/items/fried_egg",
                                 "$container": "textures/items/bowl",
-                                "$result": "textures/items/fried_egg_luncheon_meat"
+                                "$result": "textures/items/luncheonmeatsdelight/fried_egg_luncheon_meat"
                             }
                         }
                     ]
