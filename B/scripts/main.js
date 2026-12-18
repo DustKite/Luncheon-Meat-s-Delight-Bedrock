@@ -8,5 +8,7 @@ import { LuncheonMeatRiceBallComponent } from "./customComponents/blocks/Luncheo
 new LuncheonMeatRiceBallComponent();
 import { LuncheonMeatDelightBook } from "./item/LuncheonMeatDelightBook";
 new LuncheonMeatDelightBook();
-import { CookingPotRecipeRegister } from "./register/CookingPotRecipeRegister";
-new CookingPotRecipeRegister();
+import { RecipeRegister } from "./register/RecipeRegister";
+new RecipeRegister();
+import { FoodRegister } from "./register/FoodRegister";
+new FoodRegister();

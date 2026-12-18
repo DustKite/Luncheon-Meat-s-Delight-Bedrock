@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "luncheonmeatsdelight:can_shell_dough"
+    }
+  ],
+  "result": {
+    "item": "luncheonmeatsdelight:can_shell_small_toast"
+  },
+  "experience": 0.35,
+  "cookingtime": 300
+}

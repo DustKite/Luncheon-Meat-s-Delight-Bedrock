@@ -69,32 +69,32 @@
         "components": {
             "minecraft:material_instances": {
                 "*": {
-                    "texture": "small_toast",
+                    "texture": "luncheonmeatsdelight:small_toast",
                     "ambient_occlusion": false
                 }
             },
             "minecraft:collision_box": {
                 "origin": [
-                    -3.5,
-                    0.0,
-                    -2.5
+                    -5,
+                    0,
+                    -3
                 ],
                 "size": [
-                    7.0,
-                    6.0,
-                    5.0
+                    10,
+                    8,
+                    6
                 ]
             },
             "minecraft:selection_box": {
                 "origin": [
-                    -3.5,
-                    0.0,
-                    -2.5
+                    -5,
+                    0,
+                    -3
                 ],
                 "size": [
-                    7.0,
-                    6.0,
-                    5.0
+                    10,
+                    8,
+                    6
                 ]
             },
             "minecraft:destructible_by_mining": {
@@ -103,8 +103,16 @@
             "minecraft:destructible_by_explosion": {
                 "explosion_resistance": 0.01
             },
-            "tag:farmersdelight:can_cut.tag.farmersdelight:is_knife": {},
-            "minecraft:geometry": "geometry.small_toast",
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": false,
+                        "on_liquid_touches": "popped"
+                    }
+                ]
+            },
+            "minecraft:geometry": "geometry.luncheonmeatsdelight.small_toast",
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"
             }

@@ -1,0 +1,21 @@
+
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": {
+      "tag": "forge:dough"
+    },
+    "b": {
+      "item": "luncheonmeatsdelight:can_shell_abandon"
+    }
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:can_shell_dough",
+    "count": 1
+  }
+}

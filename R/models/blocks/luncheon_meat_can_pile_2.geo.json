@@ -1,0 +1,59 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.luncheonmeatsdelight.luncheon_meat_can_pile_2",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [8, 0, -8],
+					"cubes": [
+						{
+							"origin": [-8, 0, 1],
+							"size": [10, 7, 6],
+							"uv": {
+								"north": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"east": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"south": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"west": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"up": { "uv": [10, 13], "uv_size": [-10, -6], "material_instance": "luncheon_meat_can" },
+								"down": { "uv": [16, 16], "uv_size": [-6, -10], "uv_rotation": 90, "material_instance": "luncheon_meat_can" }
+							}
+						},
+						{
+							"origin": [-8, 0, -7],
+							"size": [10, 7, 6],
+							"uv": {
+								"north": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"east": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"south": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"west": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"up": { "uv": [10, 13], "uv_size": [-10, -6], "material_instance": "luncheon_meat_can" },
+								"down": { "uv": [16, 16], "uv_size": [-6, -10], "uv_rotation": 90, "material_instance": "luncheon_meat_can" }
+							}
+						},
+						{
+							"origin": [2, 0, -5],
+							"size": [6, 7, 10],
+							"uv": {
+								"north": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"east": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"south": { "uv": [10, 0], "uv_size": [6, 7], "material_instance": "luncheon_meat_can" },
+								"west": { "uv": [0, 0], "uv_size": [10, 7], "material_instance": "luncheon_meat_can" },
+								"up": { "uv": [10, 13], "uv_size": [-10, -6], "uv_rotation": 90, "material_instance": "luncheon_meat_can" },
+								"down": { "uv": [16, 16], "uv_size": [-6, -10], "material_instance": "luncheon_meat_can" }
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

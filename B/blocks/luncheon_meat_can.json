@@ -30,23 +30,38 @@
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
-                            "texture": "luncheon_meat_can"
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
+                        },
+                        "luncheon_meat_can": {
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
                         }
                     },
                     "minecraft:selection_box": {
                         "origin": [
-                            -3.1,
-                            0.0,
-                            -2.1
+                            -5,
+                            0,
+                            -3
                         ],
                         "size": [
-                            6.2,
-                            4.7,
-                            4.2
+                            10,
+                            7,
+                            6
                         ]
                     },
                     "minecraft:loot": "loot_tables/luncheonmeatsdelight/luncheon_meat_can_block.json",
-                    "minecraft:geometry": "geometry.luncheon_meat_can"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_can",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -3
+                        ],
+                        "size": [
+                            10,
+                            7,
+                            6
+                        ]
+                    }
                 }
             },
             {
@@ -54,23 +69,38 @@
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
-                            "texture": "luncheon_meat_can_open"
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can_open"
+                        },
+                        "luncheon_meat_can_open": {
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can_open"
                         }
                     },
                     "minecraft:selection_box": {
                         "origin": [
-                            -3.1,
-                            0.0,
-                            -2.1
+                            -5,
+                            0,
+                            -3
                         ],
                         "size": [
-                            6.2,
-                            4.7,
-                            4.2
+                            10,
+                            8,
+                            6
                         ]
                     },
                     "minecraft:loot": "loot_tables/luncheonmeatsdelight/luncheon_meat_can_block.json",
-                    "minecraft:geometry": "geometry.luncheon_meat_can_open"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_can_open",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -3
+                        ],
+                        "size": [
+                            10,
+                            8,
+                            6
+                        ]
+                    }
                 }
             },
             {
@@ -78,23 +108,38 @@
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
-                            "texture": "luncheon_meat_can"
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
+                        },
+                        "luncheon_meat_can": {
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
                         }
                     },
                     "minecraft:selection_box": {
                         "origin": [
-                            -7.1,
-                            0.0,
-                            -2.1
+                            -5,
+                            0,
+                            -7
                         ],
                         "size": [
-                            14.2,
-                            4.7,
-                            4.2
+                            10,
+                            7,
+                            14
                         ]
                     },
                     "minecraft:loot": "loot_tables/luncheonmeatsdelight/luncheon_meat_can_pile1.json",
-                    "minecraft:geometry": "geometry.luncheon_meat_can_pile_1"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_can_pile_1",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -5,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            10,
+                            7,
+                            14
+                        ]
+                    }
                 }
             },
             {
@@ -102,23 +147,38 @@
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
-                            "texture": "luncheon_meat_can"
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
+                        },
+                        "luncheon_meat_can": {
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
                         }
                     },
                     "minecraft:selection_box": {
                         "origin": [
-                            -7.1,
-                            0.0,
-                            -5.1
+                            -8,
+                            0,
+                            -7
                         ],
                         "size": [
-                            14.2,
-                            5.0,
-                            10.2
+                            16,
+                            7,
+                            14
                         ]
                     },
                     "minecraft:loot": "loot_tables/luncheonmeatsdelight/luncheon_meat_can_pile2.json",
-                    "minecraft:geometry": "geometry.luncheon_meat_can_pile_2"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_can_pile_2",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            16,
+                            7,
+                            14
+                        ]
+                    }
                 }
             },
             {
@@ -126,23 +186,38 @@
                 "components": {
                     "minecraft:material_instances": {
                         "*": {
-                            "texture": "luncheon_meat_can_pile3"
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
+                        },
+                        "luncheon_meat_can": {
+                            "texture": "luncheonmeatsdelight:luncheon_meat_can"
                         }
                     },
                     "minecraft:selection_box": {
                         "origin": [
-                            -7.1,
-                            0.0,
-                            -5.1
+                            -8,
+                            0,
+                            -7
                         ],
                         "size": [
-                            14.2,
-                            5.0,
-                            10.2
+                            16,
+                            14,
+                            14
                         ]
                     },
                     "minecraft:loot": "loot_tables/luncheonmeatsdelight/luncheon_meat_can_pile3.json",
-                    "minecraft:geometry": "geometry.luncheon_meat_can_pile_3"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_can_pile_3",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -8,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            16,
+                            14,
+                            14
+                        ]
+                    }
                 }
             },
             {
@@ -195,24 +270,21 @@
             }
         ],
         "components": {
-            "minecraft:collision_box": {
-                "origin": [
-                    -3.1,
-                    0.0,
-                    -2.1
-                ],
-                "size": [
-                    6.2,
-                    4.7,
-                    4.2
-                ]
-            },
             "minecraft:redstone_conductivity": {
                 "allows_wire_to_step_down": false
             },
             "luncheonmeatsdelight:luncheon_meat_can": {},
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 0.01
+            },
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": false,
+                        "on_liquid_touches": "popped"
+                    }
+                ]
             },
             "minecraft:destructible_by_explosion": {
                 "explosion_resistance": 0.01

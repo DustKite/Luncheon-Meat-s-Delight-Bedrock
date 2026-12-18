@@ -26,19 +26,91 @@
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 0",
                 "components": {
-                    "minecraft:geometry": "geometry.luncheon_meat_rice_ball"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_rice_ball",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            9,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            9,
+                            14
+                        ]
+                    }
                 }
             },
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 1",
                 "components": {
-                    "minecraft:geometry": "geometry.luncheon_meat_rice_ball_2"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_rice_ball_2",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            9,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            9,
+                            14
+                        ]
+                    }
                 }
             },
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 2",
                 "components": {
-                    "minecraft:geometry": "geometry.l_bowl"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_rice_ball_3",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            2,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            2,
+                            14
+                        ]
+                    }
                 }
             },
             {
@@ -94,7 +166,16 @@
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 0.01
             },
-            "minecraft:geometry": "geometry.luncheon_meat_rice_ball",
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": false,
+                        "on_liquid_touches": "popped"
+                    }
+                ]
+            },
+            "minecraft:geometry": "geometry.luncheonmeatsdelight.luncheon_meat_rice_ball",
             "minecraft:redstone_conductivity": {
                 "allows_wire_to_step_down": false
             },
@@ -106,32 +187,17 @@
             "minecraft:loot": "loot_tables/luncheonmeatsdelight/empty.json",
             "minecraft:material_instances": {
                 "*": {
-                    "texture": "luncheon_meat_rice_ball_blockfood"
+                    "texture": "luncheonmeatsdelight:luncheon_meat_rice_ball"
+                },
+                "luncheon_meat_rice_ball": {
+                    "texture": "luncheonmeatsdelight:luncheon_meat_rice_ball"
+                },
+                "tray": {
+                    "texture": "luncheonmeatsdelight:tray"
+                },
+                "tray_bottom": {
+                    "texture": "luncheonmeatsdelight:tray_bottom"
                 }
-            },
-            "minecraft:collision_box": {
-                "origin": [
-                    -5.0,
-                    0.0,
-                    -5.0
-                ],
-                "size": [
-                    10.0,
-                    1.0,
-                    10.0
-                ]
-            },
-            "minecraft:selection_box": {
-                "origin": [
-                    -5.0,
-                    0.0,
-                    -5.0
-                ],
-                "size": [
-                    10.0,
-                    1.0,
-                    10.0
-                ]
             },
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"

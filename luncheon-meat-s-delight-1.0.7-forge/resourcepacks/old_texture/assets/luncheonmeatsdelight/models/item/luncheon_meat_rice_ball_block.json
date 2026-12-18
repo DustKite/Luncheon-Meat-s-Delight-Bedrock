@@ -1,0 +1,6 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "luncheonmeatsdelight:item/plate_of_luncheon_meat_rice_ball"
+	}
+}

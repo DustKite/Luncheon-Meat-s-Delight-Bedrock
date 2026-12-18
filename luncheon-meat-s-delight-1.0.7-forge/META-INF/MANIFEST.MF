@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: luncheonmeatsdelight
+Specification-Vendor: 
+Specification-Version: 1
+Implementation-Title: luncheonmeatsdelight_forge
+Implementation-Version: 1.0.7
+Implementation-Vendor: 
+Implementation-Timestamp: 2026-11-29T15:07:11+0800
+MixinConfigs: luncheonmeatsdelight.mixins.json
+

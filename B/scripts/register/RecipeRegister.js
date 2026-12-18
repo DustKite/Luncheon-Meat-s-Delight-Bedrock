@@ -1,0 +1,35 @@
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+import { WorldLoadAfterEvent, system, world } from "@minecraft/server";
+import { EventAPI } from "../lib/EventAPI";
+import { cookingPotRecipes } from "../data/CookingPotRecipes";
+import { cuttingBoardRecipes } from "../data/CuttingBoardRecipes";
+import { cookRecipes } from "../data/CookRecipes";
+
+function sendRecipes(id, recipes) {
+    for (const recipe of recipes) {
+        system.sendScriptEvent(id, JSON.stringify(recipe));
+    }
+}
+export class RecipeRegister {
+    register(args) {
+        system.run(() => {
+            sendRecipes("farmersdelight:cooking_pot_recipe", cookingPotRecipes);
+            sendRecipes("farmersdelight:cutting_board_recipe", cuttingBoardRecipes);
+            sendRecipes("farmersdelight:cook", cookRecipes);
+        });
+    }
+}
+__decorate([
+    EventAPI.register(world.afterEvents.worldLoad),
+    __metadata("design:type", Function),
+    __metadata("design:paramtypes", [WorldLoadAfterEvent]),
+    __metadata("design:returntype", void 0)
+], RecipeRegister.prototype, "register", null);

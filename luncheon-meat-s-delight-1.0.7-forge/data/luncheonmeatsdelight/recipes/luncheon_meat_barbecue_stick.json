@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aab",
+    "cdd"
+  ],
+  "key": {
+    "a": {
+      "item": "luncheonmeatsdelight:luncheon_meat"
+    },
+    "b": {
+      "tag": "forge:crops/cabbage"
+    },
+    "c": {
+      "item": "farmersdelight:onion"
+    },
+    "d": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:luncheon_meat_barbecue_stick",
+    "count": 2
+  }
+}

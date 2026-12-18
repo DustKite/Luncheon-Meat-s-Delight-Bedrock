@@ -68,7 +68,13 @@
         "components": {
             "minecraft:material_instances": {
                 "*": {
-                    "texture": "can_shell_small_toast"
+                    "texture": "luncheonmeatsdelight:small_toast"
+                },
+                "small_toast": {
+                    "texture": "luncheonmeatsdelight:small_toast"
+                },
+                "luncheon_meat_can_abandon": {
+                    "texture": "luncheonmeatsdelight:luncheon_meat_can_abandon"
                 }
             },
             "minecraft:redstone_conductivity": {
@@ -78,26 +84,26 @@
             "minecraft:loot": "loot_tables/luncheonmeatsdelight/can_shell_small_toast.json",
             "minecraft:collision_box": {
                 "origin": [
-                    -3.5,
-                    0.0,
-                    -2.5
+                    -5,
+                    0,
+                    -3
                 ],
                 "size": [
-                    7.0,
-                    6.0,
-                    5.0
+                    10,
+                    10,
+                    6
                 ]
             },
             "minecraft:selection_box": {
                 "origin": [
-                    -3.5,
-                    0.0,
-                    -2.5
+                    -5,
+                    0,
+                    -3
                 ],
                 "size": [
-                    7.0,
-                    6.0,
-                    5.0
+                    10,
+                    10,
+                    6
                 ]
             },
             "minecraft:destructible_by_mining": {
@@ -106,7 +112,16 @@
             "minecraft:destructible_by_explosion": {
                 "explosion_resistance": 0.01
             },
-            "minecraft:geometry": "geometry.can_shell_small_toast",
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": false,
+                        "on_liquid_touches": "popped"
+                    }
+                ]
+            },
+            "minecraft:geometry": "geometry.luncheonmeatsdelight.can_shell_small_toast",
             "minecraft:connection_rule": {
                 "accepts_connections_from": "none"
             }

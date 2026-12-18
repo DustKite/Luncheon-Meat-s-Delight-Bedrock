@@ -1,0 +1,120 @@
+{
+	"format_version": "1.21.110",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.luncheonmeatsdelight.fried_egg_luncheon_meat_2",
+				"texture_width": 16,
+				"texture_height": 16,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [0, 0.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bone",
+					"pivot": [8, 0, -8],
+					"cubes": [
+						{
+							"origin": [-7, 0, -7],
+							"size": [14, 2, 14],
+							"uv": {
+								"north": { "uv": [1, 14], "uv_size": [14, 2], "material_instance": "tray" },
+								"east": { "uv": [1, 14], "uv_size": [14, 2], "material_instance": "tray" },
+								"south": { "uv": [1, 14], "uv_size": [14, 2], "material_instance": "tray" },
+								"west": { "uv": [1, 14], "uv_size": [14, 2], "material_instance": "tray" },
+								"up": { "uv": [15, 14], "uv_size": [-14, -14], "material_instance": "tray" },
+								"down": { "uv": [15, 15], "uv_size": [-14, -14], "material_instance": "tray_bottom" }
+							}
+						},
+						{
+							"origin": [-6, 2, -5],
+							"size": [6, 2, 10],
+							"uv": {
+								"north": { "uv": [6, 2], "uv_size": [6, 2], "material_instance": "fried_egg_luncheon_meat" },
+								"east": { "uv": [6, 0], "uv_size": [10, 2], "material_instance": "fried_egg_luncheon_meat" },
+								"south": { "uv": [12, 2], "uv_size": [-6, 2], "material_instance": "fried_egg_luncheon_meat" },
+								"west": { "uv": [6, 0], "uv_size": [10, 2], "material_instance": "fried_egg_luncheon_meat" },
+								"up": { "uv": [6, 10], "uv_size": [-6, -10], "material_instance": "fried_egg_luncheon_meat" }
+							}
+						},
+						{
+							"origin": [0, 2, 0],
+							"size": [6, 1, 6],
+							"uv": {
+								"north": { "uv": [14, 10], "uv_size": [-6, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"east": { "uv": [8, 10], "uv_size": [6, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"south": { "uv": [8, 10], "uv_size": [6, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"west": { "uv": [8, 10], "uv_size": [6, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"up": { "uv": [12, 10], "uv_size": [-6, -6], "material_instance": "fried_egg_luncheon_meat" }
+							}
+						},
+						{
+							"origin": [1, 3, 2],
+							"size": [2, 1, 2],
+							"uv": {
+								"north": { "uv": [11, 6], "uv_size": [-2, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"east": { "uv": [11, 8], "uv_size": [-2, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"south": { "uv": [9, 7], "uv_size": [2, 1], "material_instance": "fried_egg_luncheon_meat" },
+								"west": { "uv": [9, 6], "uv_size": [1, 2], "uv_rotation": 270, "material_instance": "fried_egg_luncheon_meat" },
+								"up": { "uv": [11, 8], "uv_size": [-2, -2], "material_instance": "fried_egg_luncheon_meat" }
+							}
+						}
+					]
+				}
+			],
+			"item_display_transforms": {
+				"thirdperson_righthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"thirdperson_lefthand": {
+					"rotation": [75, 45, 0],
+					"translation": [0, 2.5, 0],
+					"scale": [0.375, 0.375, 0.375],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_righthand": {
+					"rotation": [0, 45, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"firstperson_lefthand": {
+					"rotation": [0, -135, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.4, 0.4, 0.4],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"ground": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 3, 0],
+					"scale": [0.25, 0.25, 0.25],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				},
+				"gui": {
+					"rotation": [30, -135, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.625, 0.625, 0.625],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0],
+					"fit_to_frame": false
+				},
+				"fixed": {
+					"rotation": [0, 0, 0],
+					"translation": [0, 0, 0],
+					"scale": [0.5, 0.5, 0.5],
+					"rotation_pivot": [0, 0, 0],
+					"scale_pivot": [0, 0, 0]
+				}
+			}
+		}
+	]
+}

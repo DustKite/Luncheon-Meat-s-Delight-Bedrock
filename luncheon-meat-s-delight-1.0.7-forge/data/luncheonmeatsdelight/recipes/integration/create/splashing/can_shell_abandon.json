@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "luncheonmeatsdelight:can_shell_abandon"
+    }
+  ],
+  "results": [
+    {
+      "item": "luncheonmeatsdelight:can_shell"
+    }
+  ]
+}

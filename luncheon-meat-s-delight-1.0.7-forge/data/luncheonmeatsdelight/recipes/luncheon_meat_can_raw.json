@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "bc",
+    " d"
+  ],
+  "key": {
+    "a": {
+      "item": "luncheonmeatsdelight:minced_pork"
+    },
+    "b": {
+      "tag": "luncheonmeatsdelight:starch"
+    },
+    "c": {
+      "item": "minecraft:red_dye"
+    },
+    "d": {
+      "item": "luncheonmeatsdelight:can_shell"
+    }
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:luncheon_meat_can_raw",
+    "count": 1
+  }
+}

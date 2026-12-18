@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "facing=north,bites=2": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat"
+    },
+    "facing=north,bites=1": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_2"
+    },
+    "facing=north,bites=0": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_3"
+    },
+    "facing=south,bites=2": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat",
+      "y": 180
+    },
+    "facing=south,bites=1": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_2",
+      "y": 180
+    },
+    "facing=south,bites=0": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_3",
+      "y": 180
+    },
+    "facing=west,bites=2": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat",
+      "y": 270
+    },
+    "facing=west,bites=1": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_2",
+      "y": 270
+    },
+    "facing=west,bites=0": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_3",
+      "y": 270
+    },
+    "facing=east,bites=2": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat",
+      "y": 90
+    },
+    "facing=east,bites=1": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_2",
+      "y": 90
+    },
+    "facing=east,bites=0": {
+      "model": "luncheonmeatsdelight:block/fried_egg_luncheon_meat_3",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"render_type": "minecraft:cutout",
+	"textures": {
+		"2": "luncheonmeatsdelight:block/luncheon_meat_can",
+                "particle": "luncheonmeatsdelight:block/luncheon_meat_can"
+	},
+	"elements": [
+		{
+			"from": [6, 0, 9],
+			"to": [16, 7, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 3.5, 12]},
+			"faces": {
+				"north": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"east": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"south": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"west": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"up": {"uv": [0, 7, 10, 13], "texture": "#2"},
+				"down": {"uv": [10, 6, 16, 16], "rotation": 90, "texture": "#2"}
+			}
+		},
+		{
+			"from": [6, 0, 1],
+			"to": [16, 7, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 3.5, 4]},
+			"faces": {
+				"north": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"east": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"south": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"west": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"up": {"uv": [0, 7, 10, 13], "texture": "#2"},
+				"down": {"uv": [10, 6, 16, 16], "rotation": 90, "texture": "#2"}
+			}
+		},
+		{
+			"from": [0, 0, 3],
+			"to": [6, 7, 13],
+			"rotation": {"angle": 0, "axis": "y", "origin": [3, 3.5, 8]},
+			"faces": {
+				"north": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"east": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"south": {"uv": [10, 0, 16, 7], "texture": "#2"},
+				"west": {"uv": [0, 0, 10, 7], "texture": "#2"},
+				"up": {"uv": [0, 7, 10, 13], "rotation": 90, "texture": "#2"},
+				"down": {"uv": [10, 6, 16, 16], "texture": "#2"}
+			}
+		}
+	]
+}

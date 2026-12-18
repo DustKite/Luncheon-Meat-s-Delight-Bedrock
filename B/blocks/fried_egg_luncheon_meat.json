@@ -26,19 +26,91 @@
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 0",
                 "components": {
-                    "minecraft:geometry": "geometry.fried_egg_luncheon_meat_block0"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.fried_egg_luncheon_meat",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            6,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            6,
+                            14
+                        ]
+                    }
                 }
             },
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 1",
                 "components": {
-                    "minecraft:geometry": "geometry.fried_egg_luncheon_meat_block1"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.fried_egg_luncheon_meat_2",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            4,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            4,
+                            14
+                        ]
+                    }
                 }
             },
             {
                 "condition": "query.block_state('luncheonmeatsdelight:food_block_stage') == 2",
                 "components": {
-                    "minecraft:geometry": "geometry.l_bowl"
+                    "minecraft:geometry": "geometry.luncheonmeatsdelight.fried_egg_luncheon_meat_3",
+                    "minecraft:collision_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            2,
+                            14
+                        ]
+                    },
+                    "minecraft:selection_box": {
+                        "origin": [
+                            -7,
+                            0,
+                            -7
+                        ],
+                        "size": [
+                            14,
+                            2,
+                            14
+                        ]
+                    }
                 }
             },
             {
@@ -94,7 +166,7 @@
             "minecraft:destructible_by_mining": {
                 "seconds_to_destroy": 0.01
             },
-            "minecraft:geometry": "geometry.fried_egg_luncheon_meat_block0",
+            "minecraft:geometry": "geometry.luncheonmeatsdelight.fried_egg_luncheon_meat",
             "luncheonmeatsdelight:fried_egg_luncheon_meat": {},
             "minecraft:redstone_conductivity": {
                 "allows_wire_to_step_down": false
@@ -106,31 +178,25 @@
             "minecraft:loot": "loot_tables/luncheonmeatsdelight/empty.json",
             "minecraft:material_instances": {
                 "*": {
-                    "texture": "fried_egg_luncheon_meat_block"
+                    "texture": "luncheonmeatsdelight:fried_egg_luncheon_meat"
+                },
+                "fried_egg_luncheon_meat": {
+                    "texture": "luncheonmeatsdelight:fried_egg_luncheon_meat"
+                },
+                "tray": {
+                    "texture": "luncheonmeatsdelight:tray"
+                },
+                "tray_bottom": {
+                    "texture": "luncheonmeatsdelight:tray_bottom"
                 }
             },
-            "minecraft:collision_box": {
-                "origin": [
-                    -5.0,
-                    0.0,
-                    -5.0
-                ],
-                "size": [
-                    10.0,
-                    1.0,
-                    10.0
-                ]
-            },
-            "minecraft:selection_box": {
-                "origin": [
-                    -5.0,
-                    0.0,
-                    -5.0
-                ],
-                "size": [
-                    10.0,
-                    1.0,
-                    10.0
+            "minecraft:liquid_detection": {
+                "detection_rules": [
+                    {
+                        "liquid_type": "water",
+                        "can_contain_liquid": false,
+                        "on_liquid_touches": "popped"
+                    }
                 ]
             },
             "minecraft:connection_rule": {

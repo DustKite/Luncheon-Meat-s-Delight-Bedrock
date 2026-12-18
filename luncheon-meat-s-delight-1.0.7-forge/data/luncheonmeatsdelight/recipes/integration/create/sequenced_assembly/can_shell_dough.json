@@ -1,0 +1,33 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "luncheonmeatsdelight:can_shell_abandon"
+  },
+  "loops": 1,
+  "transitionalItem": {
+    "item": "luncheonmeatsdelight:can_shell_abandon"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "luncheonmeatsdelight:can_shell_abandon"
+        },
+        {
+          "tag": "forge:dough/wheat"
+        }
+      ],
+      "results": [
+        {
+          "item": "luncheonmeatsdelight:can_shell_abandon"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "item": "luncheonmeatsdelight:can_shell_dough"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": {
+      "item": "luncheonmeatsdelight:luncheon_meat"
+    },
+    "b": {
+      "item": "farmersdelight:cooked_rice"
+    },
+    "c": {
+      "item": "minecraft:dried_kelp"
+    }
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:luncheon_meat_rice_ball",
+    "count": 2
+  }
+}

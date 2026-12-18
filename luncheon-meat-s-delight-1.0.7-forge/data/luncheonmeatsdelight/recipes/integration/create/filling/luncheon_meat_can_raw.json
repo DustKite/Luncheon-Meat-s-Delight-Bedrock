@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "luncheonmeatsdelight:can_shell"
+    },
+    {
+      "fluid": "luncheonmeatsdelight:flesh_mud",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "item": "luncheonmeatsdelight:luncheon_meat_can_raw"
+    }
+  ]
+}

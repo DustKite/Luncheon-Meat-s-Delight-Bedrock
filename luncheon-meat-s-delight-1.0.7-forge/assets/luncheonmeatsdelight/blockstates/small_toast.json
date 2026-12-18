@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "luncheonmeatsdelight:block/small_toast"
+    },
+    "facing=south": {
+      "model": "luncheonmeatsdelight:block/small_toast",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "luncheonmeatsdelight:block/small_toast",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "luncheonmeatsdelight:block/small_toast",
+      "y": 90
+    }
+  }
+}

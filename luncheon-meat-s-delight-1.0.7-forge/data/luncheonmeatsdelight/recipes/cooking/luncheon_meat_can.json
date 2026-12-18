@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "luncheonmeatsdelight:luncheon_meat_can_raw"
+    }
+  ],
+  "result": {
+    "item": "luncheonmeatsdelight:luncheon_meat_can"
+  },
+  "experience": 0.35,
+  "cookingtime": 300
+}

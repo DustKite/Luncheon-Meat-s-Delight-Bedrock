@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:porkchop"
+    }
+  ],
+  "tool": {
+    "tag": "forge:rods"
+  },
+  "result": [
+    {
+      "item": "luncheonmeatsdelight:minced_pork",
+      "count": 2
+    }
+  ]
+}

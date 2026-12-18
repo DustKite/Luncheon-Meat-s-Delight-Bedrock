@@ -1,54 +1,63 @@
 {
-    "resource_pack_name": "vanilla",
-    "texture_name": "atlas.items",
-    "texture_data": {
-        "luncheonmeatsdelight:can_shell": {
-            "textures": "textures/items/luncheonmeatsdelight/can_shell"
-        },
-        "luncheonmeatsdelight:can_shell_abandon": {
-            "textures": "textures/items/luncheonmeatsdelight/can_shell_abandon"
-        },
-        "luncheonmeatsdelight:can_shell_dough": {
-            "textures": "textures/items/luncheonmeatsdelight/can_shell_dough"
-        },
-        "luncheonmeatsdelight:can_shell_small_toast": {
-            "textures": "textures/items/luncheonmeatsdelight/can_shell_small_toast"
-        },
-        "luncheonmeatsdelight:flesh_mud_bucket": {
-            "textures": "textures/items/luncheonmeatsdelight/flesh_mud_bucket"
-        },
-        "luncheonmeatsdelight:fried_egg_luncheon_meat": {
-            "textures": "textures/items/luncheonmeatsdelight/fried_egg_luncheon_meat"
-        },
-        "luncheonmeatsdelight:fry_luncheon_meat": {
-            "textures": "textures/items/luncheonmeatsdelight/fry_luncheon_meat"
-        },
-        "luncheonmeatsdelight:luncheon_meat": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat"
-        },
-        "luncheonmeatsdelight:luncheon_meat_can": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_can"
-        },
-        "luncheonmeatsdelight:luncheon_meat_can_raw": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_can_raw"
-        },
-        "luncheonmeatsdelight:luncheon_meat_rice_ball": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_rice_ball"
-        },
-        "luncheonmeatsdelight:luncheon_meat_sandwich": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_sandwich"
-        },
-        "luncheonmeatsdelight:minced_pork": {
-            "textures": "textures/items/luncheonmeatsdelight/minced_pork"
-        },
-        "luncheonmeatsdelight:luncheon_meat_rice_ball_blockfood": {
-            "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_rice_ball_blockfood"
-        },
-        "luncheonmeatsdelight:book_luncheonmeatdelight": {
-            "textures": "textures/items/luncheonmeatsdelight/book_LuncheonMeatDelight"
-        },
-        "luncheonmeatsdelight:sliced_toast": {
-            "textures": "textures/items/luncheonmeatsdelight/sliced_toast"
-        }
+  "resource_pack_name": "vanilla",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "luncheonmeatsdelight:book_luncheonmeatdelight": {
+      "textures": "textures/items/luncheonmeatsdelight/book_luncheonmeatdelight"
+    },
+    "luncheonmeatsdelight:can_shell": {
+      "textures": "textures/items/luncheonmeatsdelight/can_shell"
+    },
+    "luncheonmeatsdelight:can_shell_abandon": {
+      "textures": "textures/items/luncheonmeatsdelight/can_shell_abandon"
+    },
+    "luncheonmeatsdelight:can_shell_dough": {
+      "textures": "textures/items/luncheonmeatsdelight/can_shell_dough"
+    },
+    "luncheonmeatsdelight:can_shell_small_toast": {
+      "textures": "textures/items/luncheonmeatsdelight/can_shell_small_toast"
+    },
+    "luncheonmeatsdelight:fried_egg_luncheon_meat": {
+      "textures": "textures/items/luncheonmeatsdelight/fried_egg_luncheon_meat"
+    },
+    "luncheonmeatsdelight:fry_luncheon_meat": {
+      "textures": "textures/items/luncheonmeatsdelight/fry_luncheon_meat"
+    },
+    "luncheonmeatsdelight:luncheon_meat": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat"
+    },
+    "luncheonmeatsdelight:luncheon_meat_barbecue_stick": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_barbecue_stick"
+    },
+    "luncheonmeatsdelight:luncheon_meat_can": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_can"
+    },
+    "luncheonmeatsdelight:luncheon_meat_can_raw": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_can_raw"
+    },
+    "luncheonmeatsdelight:luncheon_meat_chow_mein": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_chow_mein"
+    },
+    "luncheonmeatsdelight:luncheon_meat_rice_ball": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_rice_ball"
+    },
+    "luncheonmeatsdelight:luncheon_meat_rice_ball_blockfood": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_rice_ball_blockfood"
+    },
+    "luncheonmeatsdelight:luncheon_meat_sandwich": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_sandwich"
+    },
+    "luncheonmeatsdelight:luncheon_meat_vegetable_soup": {
+      "textures": "textures/items/luncheonmeatsdelight/luncheon_meat_vegetable_soup"
+    },
+    "luncheonmeatsdelight:minced_pork": {
+      "textures": "textures/items/luncheonmeatsdelight/minced_pork"
+    },
+    "luncheonmeatsdelight:sliced_toast": {
+      "textures": "textures/items/luncheonmeatsdelight/sliced_toast"
+    },
+    "luncheonmeatsdelight:small_toast": {
+      "textures": "textures/items/luncheonmeatsdelight/small_toast"
     }
+  }
 }

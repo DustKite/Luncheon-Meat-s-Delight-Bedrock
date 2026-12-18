@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {"item": "luncheonmeatsdelight:minced_pork"},
+    {"item": "luncheonmeatsdelight:minced_pork"},
+    {"item": "luncheonmeatsdelight:minced_pork"},
+    {"item": "luncheonmeatsdelight:minced_pork"},
+    {"item": "luncheonmeatsdelight:minced_pork"},
+    {"tag": "luncheonmeatsdelight:starch"},
+    {"tag": "luncheonmeatsdelight:starch"},
+    {"item": "minecraft:red_dye"}
+  ],
+  "results": [
+    {
+      "amount": 1000,
+      "fluid": "luncheonmeatsdelight:flesh_mud"
+    }
+  ]
+}

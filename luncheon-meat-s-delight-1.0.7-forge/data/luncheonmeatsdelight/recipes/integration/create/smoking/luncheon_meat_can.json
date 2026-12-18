@@ -1,0 +1,16 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "luncheonmeatsdelight:luncheon_meat_can_raw"
+  },
+  "result": "luncheonmeatsdelight:luncheon_meat_can"
+}

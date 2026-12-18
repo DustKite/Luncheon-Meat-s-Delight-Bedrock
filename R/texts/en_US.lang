@@ -1,4 +1,4 @@
-pack.description=For1.21.90+, Please place it above the main package to load. This addon is ported based on the original Java Edition mod Luncheon Meat 's Delight and this work is licensed under the MIT License.
+pack.description=For1.26.0+, Please place it above the main package to load. This addon is ported based on the original Java Edition mod Luncheon Meat 's Delight and this work is licensed under the MIT License.
 pack.name=Luncheon Meat 's Delight
 
 item.luncheonmeatsdelight:luncheon_meat=Luncheon Meat
@@ -9,19 +9,22 @@ item.luncheonmeatsdelight:luncheon_meat_can_raw=Raw Luncheon Meat Can
 item.luncheonmeatsdelight:minced_pork=Minced Pork
 item.luncheonmeatsdelight:can_shell_dough=Can Shell Dough
 item.luncheonmeatsdelight:sliced_toast=Sliced Toast
+item.luncheonmeatsdelight:small_toast=Small Toast
 item.luncheonmeatsdelight:luncheon_meat_sandwich=Luncheon Meat Sandwich
 item.luncheonmeatsdelight:luncheon_meat_rice_ball=Luncheon Meat Rice Ball
 item.luncheonmeatsdelight:fried_egg_luncheon_meat=Fried Egg with Luncheon Meat
 item.luncheonmeatsdelight:luncheon_meat_can=Luncheon Meat Can
 item.luncheonmeatsdelight:can_shell_small_toast=Canned Toast
-item.luncheonmeatsdelight:luncheon_meat_rice_ball_blockfood=Luncheon Meat Rice Ball Platter
+item.luncheonmeatsdelight:luncheon_meat_rice_ball_blockfood=Plate of Luncheon Meat Rice Ball
+item.luncheonmeatsdelight:luncheon_meat_chow_mein=Luncheon Meat Chow Mein
+item.luncheonmeatsdelight:luncheon_meat_vegetable_soup=Luncheon Meat Vegetable Soup
+item.luncheonmeatsdelight:luncheon_meat_barbecue_stick=Luncheon Meat Barbecue Stick
 item.luncheonmeatsdelight:book_luncheonmeatdelight=The Book of Luncheon Meat 's Delight
 
 tile.luncheonmeatsdelight:luncheon_meat_can.name=Luncheon Meat Can
 tile.luncheonmeatsdelight:can_shell_small_toast_block.name=Canned Toast Block
-tile.luncheonmeatsdelight:small_toast.name=Small Toast
 tile.luncheonmeatsdelight:fried_egg_luncheon_meat_block.name=Fried Egg & Luncheon Meat Block
-tile.luncheonmeatsdelight:luncheon_meat_rice_ball_block.name=Luncheon Meat Rice Ball Platter
+tile.luncheonmeatsdelight:luncheon_meat_rice_ball_block.name=Plate of Luncheon Meat Rice Ball
 
 luncheonmeatsdelight:itemGroup.name.luncheonmeatsdelight=Luncheon Meat 's Delight-Can
 
@@ -46,6 +49,9 @@ LuncheonMeatDelight.book.toast.small_toast=§6Small Toast§r\nCannot be eaten di
 LuncheonMeatDelight.book.toast.sliced_toast=§6Sliced Toast§r\nCan be eaten directly or used in other recipes.
 
 LuncheonMeatDelight.book.other_foods.sandwich=§6Luncheon Meat Sandwich§r\nCan be eaten directly.
+LuncheonMeatDelight.book.other_foods.barbecue_stick=§6Luncheon Meat Barbecue Stick§r\nCan be eaten directly.
+LuncheonMeatDelight.book.other_foods.vegetable_soup=§6Luncheon Meat Vegetable Soup§r\nCan be eaten directly.
+LuncheonMeatDelight.book.other_foods.chow_mein=§6Luncheon Meat Chow Mein§r\nCan be eaten directly.
 LuncheonMeatDelight.book.other_foods.rice_ball=§6Luncheon Meat Rice Ball§r\nCan be eaten directly or crafted into a Platter.
-LuncheonMeatDelight.book.other_foods.plated_rice=§6Luncheon Meat Rice Ball Platter§r\nRight-click to take Rice Balls when placed. Sneak + right-click to eat directly (up to 2 times). After consumption, right-click to retrieve an empty bowl.
+LuncheonMeatDelight.book.other_foods.plated_rice=§6Plate of Luncheon Meat Rice Ball§r\nRight-click to take Rice Balls when placed. Sneak + right-click to eat directly (up to 2 times). After consumption, right-click to retrieve an empty bowl.
 LuncheonMeatDelight.book.other_foods.fried_egg=§6Fried Egg with Luncheon Meat§r\nMust be placed to eat. Consumable twice, then becomes an empty plate. Right-click to retrieve the bowl.

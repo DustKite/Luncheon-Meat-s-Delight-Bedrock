@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "b "
+  ],
+  "key": {
+    "a": {
+      "item": "luncheonmeatsdelight:luncheon_meat_rice_ball"
+    },
+    "b": {
+      "item": "minecraft:bowl"
+    }
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:luncheon_meat_rice_ball_block",
+    "count": 1
+  }
+}

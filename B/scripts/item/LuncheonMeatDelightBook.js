@@ -30,7 +30,7 @@ function lunchMeatForm(player) {
             ]
         })
         .button({ "rawtext": [{ "text": "LuncheonMeatDelight.book.back" }] });
-    
+
     form.show(player).then((response) => {
         if (response.selection === 0) {
             mainForm(player);
@@ -67,6 +67,12 @@ function otherFoodsForm(player) {
         .body({
             "rawtext": [
                 { "translate": "LuncheonMeatDelight.book.other_foods.sandwich" },
+                { "text": "\n" },
+                { "translate": "LuncheonMeatDelight.book.other_foods.barbecue_stick" },
+                { "text": "\n" },
+                { "translate": "LuncheonMeatDelight.book.other_foods.vegetable_soup" },
+                { "text": "\n" },
+                { "translate": "LuncheonMeatDelight.book.other_foods.chow_mein" },
                 { "text": "\n" },
                 { "translate": "LuncheonMeatDelight.book.other_foods.rice_ball" },
                 { "text": "\n" },

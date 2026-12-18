@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "luncheonmeatsdelight:luncheon_meat"
+    },
+    {
+      "item": "luncheonmeatsdelight:luncheon_meat"
+    },
+    {
+      "item": "farmersdelight:fried_egg"
+    },
+    {
+      "item": "farmersdelight:fried_egg"
+    }
+  ],
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "luncheonmeatsdelight:fried_egg_luncheon_meat"
+  },
+  "experience": 0.35,
+  "cookingtime": 300
+}

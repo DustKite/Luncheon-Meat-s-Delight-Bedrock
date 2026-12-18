@@ -1,25 +1,31 @@
 {
-    "texture_data": {
-        "fried_egg_luncheon_meat_block": {
-            "textures": "textures/blocks/luncheonmeatsdelight/fried_egg_luncheon_meat_block"
-        },
-        "small_toast": {
-            "textures": "textures/blocks/luncheonmeatsdelight/small_toast"
-        },
-        "can_shell_small_toast": {
-            "textures": "textures/blocks/luncheonmeatsdelight/can_shell_small_toast"
-        },
-        "luncheon_meat_can_open": {
-            "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can_open"
-        },
-        "luncheon_meat_can": {
-            "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can"
-        },
-        "luncheon_meat_can_pile3": {
-            "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can_pile3"
-        },
-        "luncheon_meat_rice_ball_blockfood": {
-            "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_rice_ball_blockfood"
-        }
+  "texture_data": {
+    "luncheonmeatsdelight:fried_egg_luncheon_meat": {
+      "textures": "textures/blocks/luncheonmeatsdelight/fried_egg_luncheon_meat"
+    },
+    "luncheonmeatsdelight:luncheon_meat": {
+      "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat"
+    },
+    "luncheonmeatsdelight:luncheon_meat_can": {
+      "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can"
+    },
+    "luncheonmeatsdelight:luncheon_meat_can_abandon": {
+      "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can_abandon"
+    },
+    "luncheonmeatsdelight:luncheon_meat_can_open": {
+      "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_can_open"
+    },
+    "luncheonmeatsdelight:luncheon_meat_rice_ball": {
+      "textures": "textures/blocks/luncheonmeatsdelight/luncheon_meat_rice_ball"
+    },
+    "luncheonmeatsdelight:small_toast": {
+      "textures": "textures/blocks/luncheonmeatsdelight/small_toast"
+    },
+    "luncheonmeatsdelight:tray": {
+      "textures": "textures/blocks/luncheonmeatsdelight/tray"
+    },
+    "luncheonmeatsdelight:tray_bottom": {
+      "textures": "textures/blocks/luncheonmeatsdelight/tray_bottom"
     }
+  }
 }

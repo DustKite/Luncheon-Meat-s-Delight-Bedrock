@@ -1,0 +1,35 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "luncheonmeatsdelight:luncheon_meat_barbecue_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "aab",
+      "cdd"
+    ],
+    "key": {
+      "a": {
+        "item": "luncheonmeatsdelight:luncheon_meat"
+      },
+      "b": {
+        "tag": "farmersdelight:is_cabbage"
+      },
+      "c": {
+        "tag": "farmersdelight:is_onion"
+      },
+      "d": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": [
+      {
+        "item": "luncheonmeatsdelight:luncheon_meat_barbecue_stick",
+        "count": 2
+      }
+    ]
+  }
+}
